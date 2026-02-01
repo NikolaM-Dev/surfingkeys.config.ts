@@ -7,9 +7,9 @@ api.Hints.style(rosePine.hintsCSS);
 api.Hints.style(rosePine.hintsCSS, 'text');
 
 settings.theme = rosePine.theme;
-settings.tabsThreshold = 0; // Always search tabs using omnibar
+settings.tabsThreshold = 0; // Always search tabs using Omnibar
 
-// Don't active surfingkeys in this domains
+// Ignore this domains
 settings.blocklistPattern = getBlocklistPatternRegExp([
   'https://app.todoist.com',
   'https://calendar.google.com',
