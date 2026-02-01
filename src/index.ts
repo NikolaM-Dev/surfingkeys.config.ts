@@ -42,6 +42,16 @@ api.unmap('7');
 api.unmap('8');
 api.unmap('9');
 
+// Add support for seek video percentage anywhere
+for (let i = 0; i <= 9; i++) {
+  const percent = i * 10;
+  api.mapkey(String(i), `Seek to ${percent}% of video`, () => {
+    const video = document.querySelector('video');
+    if (!video || !video.duration || isNaN(video.duration)) return;
+    video.currentTime = (video.duration * percent) / 100;
+  });
+}
+
 api.mapkey('<Backspace>yl', '[Y]ank [L]ink', () => {
   const title = getPageTitle();
   const href = getPageURL();
