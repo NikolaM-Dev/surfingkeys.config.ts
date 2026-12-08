@@ -42,6 +42,8 @@ api.unmap('7');
 api.unmap('8');
 api.unmap('9');
 
+api.unmap('t');
+
 // Add support for seek video percentage anywhere
 for (let i = 0; i <= 9; i++) {
   const percent = i * 10;
