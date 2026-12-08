@@ -1,12 +1,14 @@
 {
   "name": "surfingkeys.config.ts",
-  "module": "src/index.ts",
   "type": "module",
+  "module": "src/index.ts",
   "scripts": {
     "build": "esbuild src/index.ts --bundle --minify --outfile=./dist/surfingkeys.config.js",
     "build:watch": "esbuild src/index.ts --bundle --minify --watch --outfile=./dist/surfingkeys.config.js",
     "firefox": "serve ./dist",
-    "format:fix": "prettier --write src"
+    "firefox:copy": "bun run build && cat ./dist/surfingkeys.config.js | xsel -ib",
+    "fmt:check": "prettier --check src",
+    "fmt:fix": "prettier --write src"
   },
   "devDependencies": {
     "@types/bun": "latest",
