@@ -16,5 +16,12 @@
   },
   "peerDependencies": {
     "typescript": "5.0.0"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.27.0",
+      "onFail": "download"
+    }
   }
 }
